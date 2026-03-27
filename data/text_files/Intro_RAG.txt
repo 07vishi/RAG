@@ -1,0 +1,34 @@
+What is Retrieval-Augmented Generation (RAG)?
+
+Retrieval-Augmented Generation (RAG) is an AI technique that improves the accuracy of language models by combining information retrieval with text generation.
+
+Instead of relying only on what the model learned during training, RAG searches external knowledge sources—such as documents, databases, or knowledge bases—and then uses that retrieved information to generate a better answer.
+
+How RAG Works (Simple Flow)
+
+User asks a question
+Example: “What are the side effects of this medicine?”
+
+Retriever searches relevant documents
+It finds useful information from sources like PDFs, databases, or websites.
+
+Relevant context is sent to the LLM
+The retrieved text is added to the prompt.
+
+LLM generates the final answer
+The model uses both its training and the retrieved information to respond.
+
+Why RAG is Useful
+
+More accurate answers 📈
+Uses up-to-date or domain-specific data.
+
+Reduces hallucinations 🧠
+The model relies on real documents.
+
+No retraining needed ⚡
+You can update knowledge just by changing the documents.
+
+Great for private data 🔒
+Companies can connect LLMs to internal documents.
+    
